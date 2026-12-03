@@ -35,6 +35,6 @@ All of them live at **[codewithnishant.vercel.app/free](https://codewithnishant.
 
 ### Find me
 
-[Website](https://codewithnishant.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nishantgupta-codewithnishant/) · [YouTube](https://youtube.com/@codewithnishant001) · [Instagram](https://instagram.com/codewithnishant) · [Telegram](https://t.me/codewithnishant)
+[Website](https://codewithnishant.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/codewithnishant/) · [YouTube](https://youtube.com/@codewithnishant001) · [Instagram](https://instagram.com/codewithnishant) · [Telegram](https://t.me/codewithnishant)
 
 Currently doing an MCA at Chandigarh University, and writing a weekly newsletter about what is actually worth building with AI.
