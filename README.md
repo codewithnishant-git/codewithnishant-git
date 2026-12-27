@@ -18,8 +18,8 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/brands-dark-v5.png">
-  <img src="assets/brands-light-v5.png" alt="Worked with, brand partnerships as a creator: Naukri (Career Content Partner since March 2025), Cars24, Emergent, Masai School, CloudThat, OmniDimension, CleverFiles, Unstop, Wispr Flow, Lovart, MiniMax, ONLYOFFICE." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brands-dark-v6.png">
+  <img src="assets/brands-light-v6.png" alt="Worked with: Naukri, Cars24, Emergent, Masai School, CloudThat, OmniDimension, CleverFiles, Unstop, Wispr Flow, Lovart, MiniMax, ONLYOFFICE, and many more." width="100%">
 </picture>
 
 ### Open source
