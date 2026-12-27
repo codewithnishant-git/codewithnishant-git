@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Nishant Gupta, AI Systems Engineer. Harness engineering, loop engineering, context engineering, agent teams, voice AI, automation. How my agent builds ship: plan, build, check, ship. Agents open pull requests, only a human merges." width="100%">
+  <img src="assets/banner-light.svg" alt="Nishant Gupta, AI Systems Architect, Builder, Consultant. Harness engineering, loop engineering, context engineering, agentic AI, agent teams, MCP servers, voice AI, automation, guardrails. How my agent builds ship: plan, build, check, ship. Agents open pull requests, only a human merges." width="100%">
 </picture>
 
-**I build AI systems meant for real daily use. My work is the layer around the model: harness engineering, loop engineering and context engineering for teams of agents, plus voice AI and automation for businesses.** I direct AI coding agents to build these systems, and I review and approve what they produce before it ships.
+**AI Systems Architect, builder and consultant.** I design and build agentic AI systems meant for real daily use. My work is the layer around the model: harness engineering, loop engineering and context engineering for teams of agents, plus voice AI and automation for businesses. I direct AI coding agents to build these systems, and I review and approve what they produce before it ships.
 
 `100+ AI systems built for 50+ companies` · `agent safety hook tested with 74 cases and 1,771 replayed commands` · `Naukri Career Content Partner since March 2025`
 
@@ -15,6 +15,15 @@ Building a company-wide, self-hosted AI platform at a telecom and ISP company: a
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark.svg">
   <img src="assets/cards-light.svg" alt="What I build. Harness engineering: everything around the model, hooks, guards, stop rules and a separate checker agent. Loop engineering: loops that run the agents, with error limits, round limits and a human for the final call. Context engineering: hand-off files and a builder notebook, so long work survives a fresh session. Agent teams: one agent plans and reviews, builder agents write the code, my own MCP server. Voice AI and automation: AI voice agents and business automations, 100+ systems built for 50+ companies. Self-hosted AI platforms: local models on our own GPU server, a developer portal, Git server and dashboards." width="100%">
 </picture>
+
+### What I help teams with
+
+- **Agentic AI built for real use.** Orchestrators, multi-agent builds and MCP servers, taken from a request to something people use.
+- **Agent reliability and guardrails.** The harness around the model: safety hooks, stop rules, a separate checker agent and human approval on every merge.
+- **Context engineering for long-running agents.** Hand-off files and builder notebooks, so work carries across sessions.
+- **AI on your own servers.** Server and GPU sizing, a GPU model server, local models and a self-hosted Git server.
+- **Voice AI and business automation.** AI voice agents and automations for sales, support and operations.
+- **Training teams** to work with AI agents.
 
 ### Open source
 
