@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Nishant Gupta, AI Systems Architect, Builder, Consultant. Harness engineering, loop engineering, context engineering, agentic AI, agent teams, MCP servers, voice AI, automation, guardrails. How my agent builds ship: plan, build, check, ship. Agents open pull requests, only a human merges." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=3">
+  <img src="assets/banner-light.svg?v=3" alt="Nishant Gupta, AI Systems Architect, Builder, Consultant. Harness engineering, loop engineering, context engineering, agentic AI, agent teams, MCP servers, voice AI, automation, guardrails. How my agent builds ship: plan, build, check, ship. Agents open pull requests, only a human merges." width="100%">
 </picture>
 
 **AI Systems Architect, builder and consultant.** I design and build agentic AI systems meant for real daily use. My work is the layer around the model: harness engineering, loop engineering and context engineering for teams of agents, plus voice AI and automation for businesses. I direct AI coding agents to build these systems, and I review and approve what they produce before it ships.
@@ -12,8 +12,8 @@
 Building a company-wide, self-hosted AI platform at a telecom and ISP company: a chat assistant, AI agents, MCP servers and a developer portal where an employee describes what they need and gets an internal app built for them. Every app needs a human to approve the code before it goes in.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark.svg">
-  <img src="assets/cards-light.svg" alt="What I build. Harness engineering: everything around the model, hooks, guards, stop rules and a separate checker agent. Loop engineering: loops that run the agents, with error limits, round limits and a human for the final call. Context engineering: hand-off files and a builder notebook, so long work survives a fresh session. Agent teams: one agent plans and reviews, builder agents write the code, my own MCP server. Voice AI and automation: AI voice agents and business automations, 100+ systems built for 50+ companies. Self-hosted AI platforms: local models on our own GPU server, a developer portal, Git server and dashboards." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark.svg?v=3">
+  <img src="assets/cards-light.svg?v=3" alt="What I build. Harness engineering: everything around the model, hooks, guards, stop rules and a separate checker agent. Loop engineering: loops that run the agents, with error limits, round limits and a human for the final call. Context engineering: hand-off files and a builder notebook, so long work survives a fresh session. Agent teams: one agent plans and reviews, builder agents write the code, my own MCP server. Voice AI and automation: AI voice agents and business automations, 100+ systems built for 50+ companies. Self-hosted AI platforms: local models on our own GPU server, a developer portal, Git server and dashboards." width="100%">
 </picture>
 
 ### What I help teams with
@@ -42,8 +42,8 @@ Building a company-wide, self-hosted AI platform at a telecom and ISP company: a
 ### Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" alt="AI: Claude API, MCP, LangGraph, Ollama, Qwen, pgvector, Qdrant, Whisper. Code: Python, TypeScript, FastAPI, Next.js, Angular, Node.js, Bash, Playwright. Infra: Linux, Docker, PostgreSQL, nginx, Gitea, AWS, Cloudflare, Vercel, gVisor." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=3">
+  <img src="assets/stack-light.svg?v=3" alt="AI: Claude API, MCP, LangGraph, Ollama, Qwen, pgvector, Qdrant, Whisper. Code: Python, TypeScript, FastAPI, Next.js, Angular, Node.js, Bash, Playwright. Infra: Linux, Docker, PostgreSQL, nginx, Gitea, AWS, Cloudflare, Vercel, gVisor." width="100%">
 </picture>
 
 ### Writing and teaching
